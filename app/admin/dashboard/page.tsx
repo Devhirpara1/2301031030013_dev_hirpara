@@ -85,7 +85,7 @@ export default function AdminDashboardPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between">
             <div className="flex items-center space-x-4">
-              <h1 className="text-2xl font-bold text-primary">ElixStore Admin</h1>
+              <h1 className="text-2xl font-bold text-primary">ManiShore Admin</h1>
               <Badge variant="secondary">Dashboard</Badge>
             </div>
             <Button variant="outline" onClick={handleLogout}>

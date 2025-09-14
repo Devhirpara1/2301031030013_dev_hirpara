@@ -116,8 +116,8 @@ export default function CheckoutPage() {
         key: razorpayKeyId, // Use fetched key instead of environment variable
         amount: orderData.amount,
         currency: orderData.currency,
-        name: "ElixStore",
-        description: "Purchase from ElixStore",
+        name: "ManiShore",
+        description: "Purchase from ManiShore",
         order_id: orderData.id,
         handler: async (response: any) => {
           // Verify payment and create order

@@ -9,7 +9,7 @@ export default function CompanyPage() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center space-y-6">
           <Badge variant="secondary" className="mb-4">
-            About ElixStore
+            About ManiShore
           </Badge>
           <h1 className="text-4xl md:text-5xl font-bold text-balance">Building the Future of E-commerce</h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
@@ -25,7 +25,7 @@ export default function CompanyPage() {
           <div className="space-y-6">
             <h2 className="text-3xl font-bold">Our Story</h2>
             <p className="text-muted-foreground">
-              ElixStore was born from a simple idea: everyone deserves access to quality products at fair prices. What
+              ManiShore was born from a simple idea: everyone deserves access to quality products at fair prices. What
               started as a small venture has grown into a trusted platform serving customers worldwide.
             </p>
             <p className="text-muted-foreground">
@@ -136,7 +136,7 @@ export default function CompanyPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-4">Meet Our Team</h2>
-            <p className="text-muted-foreground">The passionate people behind ElixStore</p>
+            <p className="text-muted-foreground">The passionate people behind ManiShore</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[

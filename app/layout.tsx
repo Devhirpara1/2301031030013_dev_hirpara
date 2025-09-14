@@ -9,8 +9,8 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "ElixStore - Premium E-commerce Experience",
-  description: "Discover quality products with exceptional service at ElixStore",
+  title: "ManiShore - Premium E-commerce Experience",
+  description: "Discover quality products with exceptional service at ManiShore",
   generator: "v0.app",
 }
 

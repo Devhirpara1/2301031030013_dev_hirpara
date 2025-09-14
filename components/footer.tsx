@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold text-primary">ElixStore</h3>
+            <h3 className="text-lg font-semibold text-primary">ManiShore</h3>
             <p className="text-sm text-muted-foreground">
               Your trusted partner for quality products and exceptional service. We're committed to bringing you the
               best shopping experience.
@@ -86,7 +86,7 @@ export function Footer() {
             <div className="space-y-2">
               <div className="flex items-center space-x-2">
                 <Mail className="h-4 w-4 text-primary" />
-                <span className="text-sm text-muted-foreground">info@elixstore.com</span>
+                <span className="text-sm text-muted-foreground">info@ManiShore.com</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Phone className="h-4 w-4 text-primary" />
@@ -101,7 +101,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t border-border">
-          <p className="text-center text-sm text-muted-foreground">© 2024 ElixStore. All rights reserved.</p>
+          <p className="text-center text-sm text-muted-foreground">© 2024 ManiShore. All rights reserved.</p>
         </div>
       </div>
     </footer>

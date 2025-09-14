@@ -42,7 +42,7 @@ export default async function HomePage() {
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Why Choose ElixStore?</h2>
+            <h2 className="text-3xl font-bold mb-4">Why Choose ManiShore?</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               We're committed to providing exceptional service and quality products
             </p>
@@ -142,7 +142,7 @@ export default async function HomePage() {
             <CardContent className="p-12 text-center space-y-6">
               <h2 className="text-3xl font-bold">Ready to Start Shopping?</h2>
               <p className="text-lg opacity-90 max-w-2xl mx-auto">
-                Join thousands of satisfied customers who trust ElixStore for their shopping needs.
+                Join thousands of satisfied customers who trust ManiShore for their shopping needs.
               </p>
               <Button size="lg" variant="secondary" asChild>
                 <Link href="/products">

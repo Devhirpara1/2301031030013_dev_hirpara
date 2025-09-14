@@ -25,7 +25,7 @@ export function Navigation() {
           {/* Logo */}
           <div className="flex items-center">
             <Link href="/" className="text-2xl font-bold text-primary">
-              ElixStore
+              ManiShore
             </Link>
           </div>
 

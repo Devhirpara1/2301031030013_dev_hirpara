@@ -133,8 +133,8 @@ export default function ContactPage() {
                   <Mail className="h-5 w-5 text-primary mt-0.5" />
                   <div>
                     <p className="font-medium">Email</p>
-                    <p className="text-muted-foreground">info@elixstore.com</p>
-                    <p className="text-muted-foreground">support@elixstore.com</p>
+                    <p className="text-muted-foreground">info@ManiShore.com</p>
+                    <p className="text-muted-foreground">support@ManiShore.com</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-3">

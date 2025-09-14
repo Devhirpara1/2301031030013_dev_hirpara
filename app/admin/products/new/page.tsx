@@ -33,8 +33,7 @@ export default function NewProductPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const router = useRouter();
 
-  const [categories, setCategories] = useState<string[]>([]);
-  const [catsLoading, setCatsLoading] = useState(true);
+  const categories = ["Electronics", "Clothing", "Footwear", "Accessories", "Home & Kitchen"];
 
   const handleInputChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -76,22 +75,6 @@ export default function NewProductPage() {
       setIsSubmitting(false);
     }
   };
-
-  useEffect(() => {
-    const fetchCategories = async () => {
-      try {
-        const res = await fetch("/api/admin/categories");
-        const data = await res.json();
-        setCategories((data.categories || []).map((c: any) => c.name));
-      } catch (err) {
-        console.error("Error fetching categories", err);
-      } finally {
-        setCatsLoading(false);
-      }
-    };
-
-    fetchCategories();
-  }, []);
 
   return (
     <div className="min-h-screen bg-muted/50">
@@ -141,13 +124,7 @@ export default function NewProductPage() {
                     }
                   >
                     <SelectTrigger>
-                      <SelectValue
-                        placeholder={
-                          catsLoading
-                            ? "Loading categories..."
-                            : "Select category"
-                        }
-                      />
+                      <SelectValue placeholder="Select category" />
                     </SelectTrigger>
                     <SelectContent>
                       {categories.map((category) => (
