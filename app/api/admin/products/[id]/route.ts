@@ -70,8 +70,15 @@ export async function DELETE(request: NextRequest, { params }: { params: Promise
     console.log("Deleting product with id:", id)
     const supabase = await createClient()
 
-    const { data, error } = await supabase.from("products").delete().eq("id", id).select()
+    // First delete related order_items
+    const { error: orderItemsError } = await supabase.from("order_items").delete().eq("product_id", id)
+    if (orderItemsError) {
+      console.error("Supabase order_items delete error:", orderItemsError)
+      return NextResponse.json({ error: orderItemsError.message }, { status: 500 })
+    }
 
+    // Now delete the product
+    const { data, error } = await supabase.from("products").delete().eq("id", id).select()
     if (error) {
       console.error("Supabase delete error:", error)
       return NextResponse.json({ error: error.message }, { status: 500 })

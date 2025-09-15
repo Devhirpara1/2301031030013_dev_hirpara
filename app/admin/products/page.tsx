@@ -65,16 +65,16 @@ export default function AdminProductsPage() {
       const response = await fetch(`/api/admin/products/${productId}`, {
         method: "DELETE",
       })
-
-      if (response.ok) {
+      const data = await response.json()
+      if (response.ok && data.success) {
         setProducts(products.filter((p) => p.id !== productId))
         alert("Product deleted successfully")
       } else {
-        alert("Failed to delete product")
+        alert("Failed to delete product: " + (data.error || "Unknown error"))
       }
     } catch (error) {
       console.error("Error deleting product:", error)
-      alert("Failed to delete product")
+      alert("Failed to delete product: " + error)
     }
   }
 

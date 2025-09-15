@@ -33,6 +33,16 @@ export default async function HomePage() {
               <Button variant="outline" size="lg" asChild>
                 <Link href="/company">Learn More</Link>
               </Button>
+              <Button
+                size="lg"
+                variant="ghost"
+                className="border border-primary/40 text-primary font-semibold hover:bg-primary/10 transition"
+                asChild
+              >
+                <Link href="/login">
+                  Login
+                </Link>
+              </Button>
             </div>
           </div>
         </div>

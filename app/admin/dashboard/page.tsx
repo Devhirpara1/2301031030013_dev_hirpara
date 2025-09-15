@@ -16,6 +16,16 @@ interface DashboardStats {
 }
 
 export default function AdminDashboardPage() {
+  // Get user info from localStorage
+  const [userInfo, setUserInfo] = useState<{username: string, email: string} | null>(null)
+
+  useEffect(() => {
+    const username = localStorage.getItem("client_username") || ""
+    const email = localStorage.getItem("client_email") || ""
+    if (username || email) {
+      setUserInfo({ username, email })
+    }
+  }, [])
   const [isAuthenticated, setIsAuthenticated] = useState(false)
   const [stats, setStats] = useState<DashboardStats>({
     totalProducts: 0,
@@ -80,6 +90,22 @@ export default function AdminDashboardPage() {
 
   return (
     <div className="min-h-screen bg-muted/50">
+      {/* User Info Section */}
+      {userInfo && (
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
+          <Card className="mb-8">
+            <CardHeader>
+              <CardTitle>User Information</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="space-y-2">
+                <div><span className="font-semibold">Username:</span> {userInfo.username}</div>
+                <div><span className="font-semibold">Email:</span> {userInfo.email}</div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      )}
       {/* Header */}
       <header className="bg-background border-b border-border">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

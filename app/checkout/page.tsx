@@ -36,7 +36,13 @@ export default function CheckoutPage() {
     shippingAddress: "",
   })
 
+  // Check client authentication on mount
   useEffect(() => {
+    const isLoggedIn = localStorage.getItem("client_authenticated") === "true"
+    if (!isLoggedIn) {
+      router.push("/login")
+      return
+    }
     fetchCartItems()
     loadRazorpayScript()
     fetchRazorpayKey()
